@@ -23,7 +23,6 @@ To rebuild the database, run `shop_setup.sql` in SQLite.
 
 ## Files
 - `shop_setup.sql`: creates the tables and inserts the data
-- `shop_query.sql`: my first queries (SELECT, WHERE, ORDER BY)
 - `analysis_queries.sql`: 9 analysis queries with comments
 - `shop.db`: the finished database
 
