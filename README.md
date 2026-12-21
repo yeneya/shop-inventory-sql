@@ -10,6 +10,17 @@ Two tables in a SQLite database (`shop.db`). The data is sample data made for pr
 
 To rebuild the database, run `shop_setup.sql` in SQLite.
 
+## Questions answered
+1. Which products need to be reordered?
+2. Which supplier should I call first?
+3. Which products make the most revenue and profit?
+4. Which products have the best profit margin?
+5. How much did the shop sell each day?
+6. How much did each seller sell?
+7. Were any sales made below the normal price?
+8. Are any seller names missing?
+9. How much money is tied up in stock?
+
 ## Files
 - `shop_setup.sql`: creates the tables and inserts the data
 - `shop_query.sql`: my first queries (SELECT, WHERE, ORDER BY)
